@@ -458,6 +458,18 @@ export const experience = {
       description: "Mission data science au sein du plus grand groupe télécom d'Afrique de l'Ouest. ",
       techs: ["Python", "Data Science", "ML", "Analytics"],
     },
+    {
+      role: "Développeur Data",
+      company: "Orange Digital Center – Sonatel Academy",
+      period: "Janv. 2024 — Avr. 2025",
+      startDate: "2024-01",
+      endDate: "2025-04",
+      description: "<p data-pm-slice=\"1 3 []\">Formation intensive axée sur la pratique et la réalisation de projets, avec une approche orientée vers la résolution de problématiques concrètes liées à la donnée.</p><ul data-spread=\"false\"><li><p>Mise en pratique des compétences en développement et traitement de données à travers des projets applicatifs.</p></li><li><p>Réalisation de travaux pratiques couvrant les différentes étapes du cycle de vie de la donnée.</p></li><li><p>Développement de solutions permettant de collecter, traiter, structurer et exploiter des données.</p></li><li><p>Application des méthodes de travail collaboratives et des bonnes pratiques de développement.</p></li><li><p>Renforcement de l'autonomie technique à travers la conception et la réalisation de projets.</p></li></ul>",
+      techs: ["Développement Data", "Python", "SQL · Traitement de données", "Analyse de données", "Gestion de projets techniques"],
+      techGroups: [
+        { label: "", items: [] },
+      ],
+    },
   ],
 };
 
