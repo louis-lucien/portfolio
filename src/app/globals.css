@@ -246,3 +246,8 @@ html[data-theme="light"] .noise::after {
     scroll-behavior: auto !important;
   }
 }
+
+/* Mode clair : pas de voile sur les captures, il les délavait. */
+html[data-theme="light"] .image-veil {
+  display: none;
+}

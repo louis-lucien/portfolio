@@ -164,15 +164,15 @@ export default function Projects() {
               >
                 {/* Project image */}
                 {img ? (
-                  <div className="relative h-60 bg-[var(--color-surface)] overflow-hidden">
+                  <div className="relative h-60 bg-[var(--color-surface)] border-b border-[var(--color-border)] overflow-hidden">
                     <Image
                       src={img}
                       alt={project.title}
                       fill
                       sizes="(min-width: 768px) 560px, 100vw"
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                      className="object-cover object-top origin-top group-hover:scale-105 transition-transform duration-700"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-transparent to-transparent" />
+                    <div className="image-veil absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-transparent to-transparent" />
                   </div>
                 ) : null}
 
@@ -346,7 +346,7 @@ export default function Projects() {
 
               <div className="overflow-y-auto">
               {projectImage(selected) ? (
-                <div className="relative h-52 sm:h-60 bg-[var(--color-surface-light)]">
+                <div className="relative h-52 sm:h-60 bg-[var(--color-surface-light)] border-b border-[var(--color-border)]">
                   <Image
                     src={projectImage(selected) as string}
                     alt={selected.title}
@@ -354,7 +354,7 @@ export default function Projects() {
                     sizes="672px"
                     className="object-cover object-top"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-[var(--color-surface)]/30 to-transparent" />
+                  <div className="image-veil absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-[var(--color-surface)]/30 to-transparent" />
                 </div>
               ) : (
                 <div className="h-2 bg-gradient-to-r from-[var(--color-primary)] via-[var(--color-accent)] to-[var(--color-secondary)]" />
