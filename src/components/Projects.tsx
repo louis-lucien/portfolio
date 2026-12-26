@@ -164,14 +164,15 @@ export default function Projects() {
               >
                 {/* Project image */}
                 {img ? (
-                  <div className="relative h-48 bg-[var(--color-surface)] overflow-hidden">
+                  <div className="relative h-60 bg-[var(--color-surface)] overflow-hidden">
                     <Image
                       src={img}
                       alt={project.title}
                       fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-700"
+                      sizes="(min-width: 768px) 560px, 100vw"
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-[var(--color-surface)]/40 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-transparent to-transparent" />
                   </div>
                 ) : null}
 
@@ -350,7 +351,8 @@ export default function Projects() {
                     src={projectImage(selected) as string}
                     alt={selected.title}
                     fill
-                    className="object-cover"
+                    sizes="672px"
+                    className="object-cover object-top"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-[var(--color-surface)]/30 to-transparent" />
                 </div>
@@ -394,7 +396,8 @@ export default function Projects() {
                             src={src}
                             alt={`${selected.title} — capture ${gi + 1}`}
                             fill
-                            className="object-cover transition-transform duration-500 group-hover/thumb:scale-110"
+                            sizes="220px"
+                            className="object-cover object-top transition-transform duration-500 group-hover/thumb:scale-110"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover/thumb:opacity-100 transition-opacity duration-300" />
                         </motion.button>
